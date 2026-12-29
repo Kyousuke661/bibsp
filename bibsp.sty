@@ -16,7 +16,7 @@
 \PassOptionsToPackage{compress}{cleveref}
 \RequirePackage{cleveref}
 \DeclareOption{lncs}{%
-  \acsetup{uc-cmd=\capitalisewords}
+  \acsetup{uppercase/cmd=\ecapitalisewords}
   \MFUhyphentrue
   \let\ac\Ac
   \let\acf\Acf
@@ -1163,7 +1163,7 @@
 }
 \DeclareAcronym{WFWO}{%
   short = {WF+WO},
-  long = {\acifused{WF}{\acs{WF}}{\acl{WF}} with website oracles},
+  long = {\acroifusedTF{WF}{\acs{WF}}{\acl{WF}} with website oracles},
   cite = {WebsiteFingerprintingWithWebsiteOracles},
 }
 
